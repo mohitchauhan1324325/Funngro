@@ -85,7 +85,7 @@ const Teen = () => {
 
 
             {/* Why Choose Funngro Section */}
-            <section className="max-w-7xl mx-auto px-6 py-20">
+            <section id="about" className="max-w-7xl mx-auto px-6 py-20">
 
                 <div className="text-center max-w-2xl mx-auto mb-14">
                     <span className="text-green-700 font-semibold uppercase tracking-wider text-sm">

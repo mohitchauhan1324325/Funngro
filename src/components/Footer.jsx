@@ -19,11 +19,11 @@ const Footer = () => {
                             Learn, work, earn and grow with Funngro.
                         </p>
                         <div className="flex gap-5 mt-6 text-sm font-medium">
-                            <a href="#" className="text-gray-300 hover:text-green-300">
+                            <a href="https://www.instagram.com/mohit9569204/?hl=en" className="text-gray-300 hover:text-green-300">
                                 Instagram
                             </a>
 
-                            <a href="#" className="text-gray-300 hover:text-green-300">
+                            <a href="https://www.linkedin.com/in/mohit-chauhan-1593a3321/" className="text-gray-300 hover:text-green-300">
                                 LinkedIn
                             </a>
                         </div>
@@ -46,14 +46,14 @@ const Footer = () => {
                     <div>
                         <h3 className="font-bold text-lg mb-5">Resources</h3>
                         <ul className="space-y-4 text-gray-300">
-                            <li><a href="#" className="hover:text-green-300">About Us</a></li>
-                            <li><a href="#" className="hover:text-green-300">How It Works</a></li>
-                            <li><a href="#" className="hover:text-green-300">Contact Us</a></li>
+                            <li><a href="/#about" className="hover:text-green-300">About Us</a></li>
+                            <li><a href="/#how-it-works" className="hover:text-green-300">How It Works</a></li>
+                            <li><a href="/#contact" className="hover:text-green-300">Contact Us</a></li>
                         </ul>
                     </div>
 
                     {/* Contact */}
-                    <div>
+                    <div id="contact">
                         <h3 className="font-bold text-lg mb-5">Get in Touch</h3>
 
                         <p className="text-gray-300">
