@@ -312,7 +312,7 @@ const Company = () => {
                                 className="relative bg-white rounded-3xl p-8 text-center shadow-sm hover:shadow-xl transition duration-300"
                             >
 
-                                <span className="absolute top-5 right-6 text-4xl font-extrabold text-blue-200">
+                                <span className="absolute top-5 right-6 text-4xl font-extrabold text-blue-700">
                                     {step.number}
                                 </span>
 
@@ -351,7 +351,7 @@ const Company = () => {
                             Ready to Discover Your Next Generation of Talent?
                         </h2>
 
-                        <p className="text-blue-200 text-lg mt-6 max-w-2xl mx-auto">
+                        <p className="text-blue-700 text-lg mt-6 max-w-2xl mx-auto">
                             Connect with creative young minds, find fresh perspectives
                             and bring your business ideas to life.
                         </p>
