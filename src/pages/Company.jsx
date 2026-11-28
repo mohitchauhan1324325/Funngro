@@ -24,13 +24,13 @@ const Company = () => {
                     {/* Left Content */}
                     <div>
 
-                        <span className="inline-block bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                        <span className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
                             💼 Smart Hiring Starts Here
                         </span>
 
                         <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight">
                             Discover
-                            <span className="text-blue-600"> Young Talent </span>
+                            <span className="text-blue-800"> Young Talent </span>
                             for Your Business!
                         </h1>
 
@@ -48,7 +48,7 @@ const Company = () => {
                                         behavior: "smooth",
                                     })
                                 }
-                                className="bg-blue-600 hover:bg-blue-700 text-white px-7 py-4 rounded-full font-semibold flex items-center gap-2 transition"
+                                className="bg-blue-700 hover:bg-blue-800 text-white px-7 py-4 rounded-full font-semibold flex items-center gap-2 transition"
                             >
                                 Hire Young Talent
                                 <ArrowRight size={20} />
@@ -97,12 +97,12 @@ const Company = () => {
 
                 <div className="text-center max-w-2xl mx-auto mb-14">
 
-                    <span className="text-blue-600 font-semibold uppercase tracking-wider text-sm">
+                    <span className="text-blue-800 font-semibold uppercase tracking-wider text-sm">
                         Why Choose Funngro?
                     </span>
 
                     <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mt-3">
-                        Fresh Talent. <span className="text-blue-600">Fresh Ideas.</span>
+                        Fresh Talent. <span className="text-blue-800">Fresh Ideas.</span>
                     </h2>
 
                     <p className="text-gray-600 mt-5 text-lg">
@@ -168,12 +168,12 @@ const Company = () => {
                 <div className="max-w-7xl mx-auto px-6">
 
                     <div className="text-center mb-14">
-                        <span className="text-blue-600 font-semibold uppercase tracking-wider text-sm">
+                        <span className="text-blue-800 font-semibold uppercase tracking-wider text-sm">
                             Explore Talent
                         </span>
 
                         <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mt-3">
-                            Skills That Drive <span className="text-blue-600">Growth</span>
+                            Skills That Drive <span className="text-blue-800">Growth</span>
                         </h2>
 
                         <p className="text-gray-600 mt-5 text-lg">
@@ -253,7 +253,7 @@ const Company = () => {
 
                     {selectedService && (
                         <div className="mt-8 text-center">
-                            <p className="text-blue-700 font-semibold">
+                            <p className="text-blue-800 font-semibold">
                                 Selected Service: {selectedService}
                             </p>
 
@@ -271,12 +271,12 @@ const Company = () => {
                 <div className="max-w-7xl mx-auto px-6">
 
                     <div className="text-center mb-16">
-                        <span className="text-blue-600 font-semibold uppercase tracking-wider text-sm">
+                        <span className="text-blue-800 font-semibold uppercase tracking-wider text-sm">
                             Simple Process
                         </span>
 
                         <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mt-3">
-                            How It <span className="text-blue-600">Works</span>
+                            How It <span className="text-blue-800">Works</span>
                         </h2>
 
                         <p className="text-gray-600 mt-5 text-lg">
@@ -312,7 +312,7 @@ const Company = () => {
                                 className="relative bg-white rounded-3xl p-8 text-center shadow-sm hover:shadow-xl transition duration-300"
                             >
 
-                                <span className="absolute top-5 right-6 text-4xl font-extrabold text-blue-100">
+                                <span className="absolute top-5 right-6 text-4xl font-extrabold text-blue-200">
                                     {step.number}
                                 </span>
 
@@ -339,7 +339,7 @@ const Company = () => {
 
             {/* Final CTA Section */}
             <section className="max-w-7xl mx-auto px-6 py-20">
-                <div className="bg-blue-600 rounded-[2rem] px-8 py-16 md:p-20 text-center relative overflow-hidden">
+                <div className="bg-blue-700 rounded-[2rem] px-8 py-16 md:p-20 text-center relative overflow-hidden">
 
                     <div className="absolute w-64 h-64 bg-blue-500 rounded-full blur-3xl -top-20 -left-20 opacity-50"></div>
 
@@ -351,14 +351,14 @@ const Company = () => {
                             Ready to Discover Your Next Generation of Talent?
                         </h2>
 
-                        <p className="text-blue-100 text-lg mt-6 max-w-2xl mx-auto">
+                        <p className="text-blue-200 text-lg mt-6 max-w-2xl mx-auto">
                             Connect with creative young minds, find fresh perspectives
                             and bring your business ideas to life.
                         </p>
 
                         <button
                             onClick={() => window.open("https://www.funngro.com/", "_blank")}
-                            className="mt-9 bg-white text-blue-700 hover:bg-blue-50 px-9 py-4 rounded-full font-bold transition"
+                            className="mt-9 bg-white text-blue-800 hover:bg-blue-50 px-9 py-4 rounded-full font-bold transition"
                         >
                             Get Started Today →
                         </button>

@@ -27,9 +27,9 @@ const Teen = () => {
 
                         <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight">
                             Turn Your
-                            <span className="text-green-600"> Skills </span>
+                            <span className="text-green-700"> Skills </span>
                             Into
-                            <span className="text-orange-500"> Earnings!</span>
+                            <span className="text-orange-700"> Earnings!</span>
                         </h1>
 
                         <p className="text-gray-600 text-lg mt-6 leading-relaxed max-w-xl">
@@ -45,7 +45,7 @@ const Teen = () => {
                                         behavior: "smooth",
                                     })
                                 }
-                                className="bg-green-600 hover:bg-green-700 text-white px-7 py-4 rounded-full font-semibold flex items-center gap-2 transition"
+                                className="bg-green-700 hover:bg-green-800 text-white px-7 py-4 rounded-full font-semibold flex items-center gap-2 transition"
                             >
                                 Explore Projects
                                 <ArrowRight size={20} />
@@ -88,12 +88,12 @@ const Teen = () => {
             <section className="max-w-7xl mx-auto px-6 py-20">
 
                 <div className="text-center max-w-2xl mx-auto mb-14">
-                    <span className="text-green-600 font-semibold uppercase tracking-wider text-sm">
+                    <span className="text-green-700 font-semibold uppercase tracking-wider text-sm">
                         Why Funngro?
                     </span>
 
                     <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mt-3">
-                        More Than Just <span className="text-green-600">Earning</span>
+                        More Than Just <span className="text-green-700">Earning</span>
                     </h2>
 
                     <p className="text-gray-600 mt-5 text-lg">
@@ -153,13 +153,13 @@ const Teen = () => {
                 <div className="max-w-7xl mx-auto px-6">
 
                     <div className="text-center mb-14">
-                        <span className="text-green-600 font-semibold uppercase tracking-wider text-sm">
+                        <span className="text-green-700 font-semibold uppercase tracking-wider text-sm">
                             Explore Opportunities
                         </span>
 
                         <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mt-3">
                             Find Projects That Match Your
-                            <span className="text-green-600"> Skills</span>
+                            <span className="text-green-700"> Skills</span>
                         </h2>
 
                         <p className="text-gray-600 mt-5 text-lg">
@@ -229,7 +229,7 @@ const Teen = () => {
                                     {category.desc}
                                 </p>
 
-                                <div className="mt-6 text-green-600 font-semibold flex items-center gap-2">
+                                <div className="mt-6 text-green-700 font-semibold flex items-center gap-2">
                                     Explore Category <span>→</span>
                                 </div>
 
@@ -259,12 +259,12 @@ const Teen = () => {
                 <div className="max-w-7xl mx-auto px-6">
 
                     <div className="text-center mb-16">
-                        <span className="text-green-600 font-semibold uppercase tracking-wider text-sm">
+                        <span className="text-green-700 font-semibold uppercase tracking-wider text-sm">
                             Simple Process
                         </span>
 
                         <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mt-3">
-                            How Does <span className="text-green-600">Funngro</span> Work?
+                            How Does <span className="text-green-700">Funngro</span> Work?
                         </h2>
 
                         <p className="text-gray-600 mt-5 text-lg">
@@ -296,7 +296,7 @@ const Teen = () => {
                         ].map((step, index) => (
                             <div key={index} className="relative bg-white rounded-3xl p-8 text-center shadow-sm hover:shadow-xl transition duration-300">
 
-                                <span className="absolute top-5 right-6 text-4xl font-extrabold text-green-100">
+                                <span className="absolute top-5 right-6 text-4xl font-extrabold text-green-700">
                                     {step.number}
                                 </span>
 
@@ -322,7 +322,7 @@ const Teen = () => {
 
             {/* Final CTA Section */}
             <section className="max-w-7xl mx-auto px-6 py-20">
-                <div className="bg-green-600 rounded-[2rem] px-8 py-16 md:p-20 text-center relative overflow-hidden">
+                <div className="bg-green-700 rounded-[2rem] px-8 py-16 md:p-20 text-center relative overflow-hidden">
 
                     <div className="absolute w-64 h-64 bg-green-500 rounded-full blur-3xl -top-20 -left-20 opacity-50"></div>
 

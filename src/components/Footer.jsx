@@ -10,20 +10,20 @@ const Footer = () => {
 
                     {/* Brand */}
                     <div>
-                        <Link to="/" className="text-3xl font-bold text-green-400">
+                        <Link to="/" className="text-3xl font-bold text-green-300">
                             Funngro.
                         </Link>
 
-                        <p className="text-gray-400 mt-5 leading-relaxed">
+                        <p className="text-gray-300 mt-5 leading-relaxed">
                             Connecting young talent with real-world opportunities.
                             Learn, work, earn and grow with Funngro.
                         </p>
                         <div className="flex gap-5 mt-6 text-sm font-medium">
-                            <a href="#" className="text-gray-400 hover:text-green-400">
+                            <a href="#" className="text-gray-300 hover:text-green-300">
                                 Instagram
                             </a>
 
-                            <a href="#" className="text-gray-400 hover:text-green-400">
+                            <a href="#" className="text-gray-300 hover:text-green-300">
                                 LinkedIn
                             </a>
                         </div>
@@ -32,12 +32,12 @@ const Footer = () => {
                     {/* Explore */}
                     <div>
                         <h3 className="font-bold text-lg mb-5">Explore</h3>
-                        <ul className="space-y-4 text-gray-400">
+                        <ul className="space-y-4 text-gray-300">
                             <li>
-                                <Link to="/" className="hover:text-green-400">For Teens</Link>
+                                <Link to="/" className="hover:text-green-300">For Teens</Link>
                             </li>
                             <li>
-                                <Link to="/company" className="hover:text-green-400">For Companies</Link>
+                                <Link to="/company" className="hover:text-green-300">For Companies</Link>
                             </li>
                         </ul>
                     </div>
@@ -45,10 +45,10 @@ const Footer = () => {
                     {/* Resources */}
                     <div>
                         <h3 className="font-bold text-lg mb-5">Resources</h3>
-                        <ul className="space-y-4 text-gray-400">
-                            <li><a href="#" className="hover:text-green-400">About Us</a></li>
-                            <li><a href="#" className="hover:text-green-400">How It Works</a></li>
-                            <li><a href="#" className="hover:text-green-400">Contact Us</a></li>
+                        <ul className="space-y-4 text-gray-300">
+                            <li><a href="#" className="hover:text-green-300">About Us</a></li>
+                            <li><a href="#" className="hover:text-green-300">How It Works</a></li>
+                            <li><a href="#" className="hover:text-green-300">Contact Us</a></li>
                         </ul>
                     </div>
 
@@ -56,18 +56,18 @@ const Footer = () => {
                     <div>
                         <h3 className="font-bold text-lg mb-5">Get in Touch</h3>
 
-                        <p className="text-gray-400">
+                        <p className="text-gray-300">
                             Connect with Funngro
                         </p>
 
-                        <p className="text-gray-500 text-sm mt-5">
+                        <p className="text-gray-300 text-sm mt-5">
                             Discover opportunities and grow together.
                         </p>
                     </div>
 
                 </div>
 
-                <div className="border-t border-gray-800 mt-14 pt-8 flex flex-col md:flex-row justify-between gap-4 text-sm text-gray-500">
+                <div className="border-t border-gray-800 mt-14 pt-8 flex flex-col md:flex-row justify-between gap-4 text-sm text-gray-300">
 
                     <p>© {new Date().getFullYear()} Funngro. All rights reserved.</p>
 
